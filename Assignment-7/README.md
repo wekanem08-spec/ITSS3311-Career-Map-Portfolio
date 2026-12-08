@@ -11,3 +11,9 @@ Concepts Used
 -Debugging
 
 How to Run: Run A7_Ekanem_David.py using Python.
+
+Discussion Question
+
+What is a unit test, and how do teams use automated tests in continuous integration?
+
+A unit test checks whether a small part of a program works correctly. Software teams use automated tests to find problems whenever they make changes to their code. For example, GitHub Actions can automatically run tests before developers combine their changes into a project. My Hero Builder Part 3 uses assertions to check functions and make sure they handle different situations correctly.
