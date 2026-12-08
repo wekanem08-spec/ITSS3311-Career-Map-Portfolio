@@ -10,3 +10,9 @@ Concepts Used
 
 How to Run:
 Run A4_Ekanem_David.py using Python.
+
+Discussion Question
+
+What is an upsert, and why do databases use it instead of separate create and update steps?
+
+An upsert is when a system checks whether a record already exists and either updates it or creates a new one. Databases use this because it helps prevent duplicate records and makes managing information easier. For example, a hospital can search for an existing patient before creating a new patient record. My grade book uses a similar idea by checking whether a student exists before offering to add them.
